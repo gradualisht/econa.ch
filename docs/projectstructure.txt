@@ -1,0 +1,77 @@
+econa.ch\
+├─ .gitignore
+├─ .gitattributes
+├─ .npmrc
+├─ package.json
+├─ pnpm-workspace.yaml
+├─ frontend\
+│  ├─ package.json
+│  ├─ tsconfig.json
+│  ├─ next-env.d.ts
+│  ├─ next.config.mjs
+│  ├─ app\
+│  │  ├─ layout.tsx
+│  │  ├─ globals.css
+│  │  ├─ page.tsx                # Startseite (URL-Eingabe → /r/...)
+│  │  ├─ p\
+│  │  │  └─ [id]\page.tsx        # Produktseite (Stub)
+│  │  ├─ r\
+│  │  │  └─ [...u]\page.tsx      # Passthrough (Stub)
+│  │  ├─ impressum\page.tsx
+│  │  ├─ privacy\page.tsx
+│  │  └─ shops\page.tsx
+│  ├─ components\
+│  ├─ lib\
+│  └─ public\
+│     └─ favicon.ico
+├─ backend\
+│  ├─ requirements.txt
+│  ├─ app\
+│  │  └─ main.py                  # FastAPI App + /health
+│  ├─ routers\
+│  │  ├─ product.py
+│  │  ├─ resolve.py
+│  │  └─ shops.py
+│  ├─ core\
+│  │  ├─ config.py
+│  │  ├─ db.py
+│  │  └─ security.py
+│  ├─ services\
+│  │  ├─ matching.py
+│  │  ├─ offers.py
+│  │  └─ ranking.py
+│  ├─ models\
+│  │  ├─ offer.py
+│  │  ├─ product.py
+│  │  └─ shop.py
+│  └─ schemas\
+│     ├─ product.py
+│     └─ resolve.py
+├─ parsers\
+│  ├─ common.py
+│  ├─ shop_brack.py
+│  ├─ shop_galaxus.py
+│  ├─ shop_interdiscount.py
+│  ├─ shop_melectronics.py
+│  └─ shop_microspot.py
+├─ worker\
+│  ├─ rate_limit.py
+│  ├─ tasks.py
+│  └─ worker.py
+├─ infra\
+│  ├─ docker-compose.yml         # Postgres + Redis
+│  ├─ .env.example
+│  └─ caddy\
+│     └─ Caddyfile
+├─ migrations\
+│  ├─ alembic.ini
+│  └─ versions\
+├─ scripts\
+│  ├─ health_check.sh
+│  └─ seed_merchants.py
+└─ docs\
+   ├─ ARCHITECTURE.md
+   ├─ IMPRESSUM.md
+   ├─ PRIVACY.md
+   ├─ README.md
+   └─ SECURITY.md

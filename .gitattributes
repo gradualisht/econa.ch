@@ -1,0 +1,20 @@
+﻿# Einheitliche Zeilenenden
+* text=auto eol=lf
+
+# Windows-Skripte CRLF
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+# Sprachen
+*.ts diff=typescript
+*.tsx diff=typescript
+*.py diff=python
+
+# Binärdateien
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary

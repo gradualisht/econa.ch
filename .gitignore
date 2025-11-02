@@ -1,0 +1,68 @@
+﻿# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node / Next.js / PNPM
+node_modules/
+.pnpm-store/
+.next/
+.next.cache/
+dist/
+build/
+out/
+.turbo/
+.vercel/
+.cache/
+coverage/
+*.log
+
+# Python / FastAPI
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.python-version
+
+# Env / Secrets
+.env
+.env.*
+!*.example
+
+# Docker
+.docker/
+docker-data/
+
+# Misc
+.eslintcache
+.stylelintcache
+
+# --- Supabase & DB Dumps ---
+supabase/.branches/
+supabase/.temp/
+db_dumps/
+db_dumps/**/*.sql
+db_dumps/**/*.dump
+# *.dump  # optional global, falls du das willst
+
+# --- Playwright Reports (Parser/Tests) ---
+**/playwright-report/
+**/test-results/
+
+# --- Logs Ordner (zusätzlich zu *.log) ---
+logs/
+
+# --- Optional: gezielte VS Code Freigaben ---
+# .vscode/*
+# !.vscode/mcp.json
+# !.vscode/settings.json
+
+
+# --- Status-Ordner komplett ignorieren ---
+status/
